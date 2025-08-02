@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Excited?</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #d5fefd, #90f7ec);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #222;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      margin-top: 30px;
+      background-color: #00bcd4;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.2em;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Are you excited? 😄</h1>
+  <button class="btn" onclick="goToFinal()">Yes!</button>
+
+  <script>
+    function goToFinal() {
+      window.location.href = 'message.html';
+    }
+  </script>
+</body>
+</html>
